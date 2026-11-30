@@ -1,0 +1,26 @@
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxZWZhOWM2Yy00MmRjLTZmNTAtZjc2NS1kNTc4YTI1ZjFjMjMiLCJpZGVudGl0eSI6IjFlZmYxZTJlLTQwNDYtNjE5MC05MWNmLTdjZTU1NTVlODYzOCIsInJvbGUiOiJVU0VSIiwidiI6MSwiaWF0IjoxNzgxNzE2NzI4LCJleHAiOjE4MTMyNTI3Mjh9.Ze42G41DC4oRvfss1S4J69JRr4HTw0Tw46Oi9bAXC20",
+  "ddg5": "",
+  "cookies_str": "",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+  "proxy": "PEMDZp:o0BnXb@80.253.248.145:8000",
+  "tg_proxy": "",
+  "poll_interval_sec": 30,
+  "priority_preference": "cheapest_premium",
+  "price_multiplier": 1.0,
+  "enabled_plugins": [],
+  "tg_bot_token": "8647637976:AAHxdSBKn5qBdVqIKjmz-gwkBcO-t2NMlBA",
+  "tg_admin_ids": [
+    8501752490,
+    7198537420
+  ],
+  "auto_start_engine": true,
+  "deal_commission_pct": 10.0,
+  "withdraw_commission_pct": 6.0,
+  "commission_mode": "sequential",
+  "min_balance_for_premium": 0.0,
+  "protect_negative_profit": false,
+  "low_stock_threshold": 3,
+  "reminder_hours": 12,
+  "reminder_text": "Здравствуйте, {buyer}! Если с товаром «{item_name}» всё отлично, подтвердите, пожалуйста, выполнение заказа на странице сделки и при желании оставьте отзыв. Спасибо!"
+}

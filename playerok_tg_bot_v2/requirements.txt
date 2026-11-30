@@ -1,0 +1,4 @@
+git+https://github.com/alleexxeeyy/PlayerokAPI.git
+aiogram>=3.10.0
+requests
+tqdm
